@@ -23,7 +23,7 @@ namespace APIVerve.API.ChartGenerator
         public List<string>? Labels { get; set; }
 
         /// <summary>
-        /// Array of datasets with 'name' and 'values'
+        /// Array of datasets with 'name' and 'values' (Chart.js 'label' and 'data' are accepted too)
         /// </summary>
         [JsonProperty("datasets")]
         public object Datasets { get; set; }
