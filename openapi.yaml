@@ -75,7 +75,9 @@ paths:
                     their own x values
                 datasets:
                   type: string
-                  description: Array of datasets with 'name' and 'values'
+                  description: >-
+                    Array of datasets with 'name' and 'values' (Chart.js 'label'
+                    and 'data' are accepted too)
                 title:
                   type: string
                   description: Optional title displayed on the chart
