@@ -51,7 +51,7 @@ final _formatPatterns = {
 /// Parameters:
 /// * [type] - Chart type
 /// * [labels] - Array of labels for the x-axis or chart segments. Required except for scatter and bubble charts, whose points carry their own x values
-/// * [datasets] (required) - Array of datasets with 'name' and 'values'
+/// * [datasets] (required) - Array of datasets with 'name' and 'values' (Chart.js 'label' and 'data' are accepted too)
 /// * [title] - Optional title displayed on the chart
 /// * [width] - Image width in pixels [min: 100, max: 1024]
 /// * [height] - Image height in pixels [min: 100, max: 1024]
